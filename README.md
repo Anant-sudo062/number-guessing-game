@@ -63,7 +63,13 @@ The game generates a random number between 1 and 100, and the player gets maximu
 
 *Want to play the game without setting up Python?*
 
-Download the standalone application from the [Latest Release](https://github.com/Anant-sudo062/number-guessing-game/releases/tag/v1.0.0)
+- Download the standalone application from the [Latest Release](https://github.com/Anant-sudo062/number-guessing-game/releases/tag/v1.0.0)
+- Extract it if it's inside an archive.
+- Give it execution permission:
+* right click the downloaded application.
+* Select `Properties -> Permissions`.
+* Enable `Allow executing file as program.`
+- Launch the application. (Double-click the file and choose **Run** if prompted.)
 
 **NOTE:** The currently available executable is built for Linux. Windows users can run the game using the Python source code.
 *I will be making a standalone application for windows too...*
